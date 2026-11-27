@@ -3,130 +3,200 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Axel Bolea — Full-stack, Web3 & Roblox Developer</title>
-<meta name="description" content="Freelance developer: Next.js/TypeScript SaaS, Solana & Polygon dApps, Roblox games, trading and automation bots. Ships fast, remote, worldwide.">
+<title>Axel Bolea, developer</title>
+<meta name="description" content="Axel Bolea builds web apps, Solana games, Roblox games and bots for clients worldwide. Available for freelance work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0d12;--card:#141821;--line:#232a36;--text:#e8ecf3;--muted:#9aa4b5;--accent:#6ea8ff;--accent2:#7cf0c4}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-header{padding:72px 0 40px}
-.tag{display:inline-block;font-size:13px;color:var(--accent2);border:1px solid #2a4a42;border-radius:99px;padding:4px 12px;margin-bottom:18px}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 16px}
-h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:600}
-.btn.primary{background:var(--accent);color:#08101f}.btn.ghost{border:1px solid var(--line);color:var(--text)}
-.btn:hover{text-decoration:none;opacity:.9}
-.skills{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 0}
-.skills span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px;color:var(--muted)}
-h2{font-size:26px;margin:56px 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-bottom:1px solid var(--line);background:#0e1117}
-.card .ph{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;font-size:54px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 30% 30%,#1c2433,#0e1117)}
-.card .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0 0 12px;color:var(--muted);font-size:15px}
-.stack{margin-top:auto;font-size:13px;color:#7f8ba0}
-.links{margin-top:8px;font-size:14px}
-.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.svc b{display:block;margin-bottom:4px}.svc span{color:var(--muted);font-size:15px}
-footer{margin:70px 0 50px;padding-top:26px;border-top:1px solid var(--line);color:var(--muted)}
+:root{
+  --paper:#f7f7f5; --ink:#141414; --soft:#5d5d5a; --line:#dcdcd7; --hi:#1f4fff;
+  --sans:"Geist",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;transition:text-decoration-color .15s}
+a:hover{text-decoration-color:var(--ink)}
+a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+.page{max-width:1040px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.01em}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+nav .links{display:flex;gap:22px}
+nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--ink)}
+nav b{font-weight:500}
+
+.intro{padding:88px 0 72px;display:grid;grid-template-columns:1fr;gap:28px;max-width:760px}
+.intro h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:500;margin:0;text-wrap:balance}
+.intro h1 span{color:var(--soft)}
+.intro p{margin:0;color:var(--soft);max-width:600px}
+.status{display:flex;align-items:center;gap:10px;color:var(--ink)}
+.status i{width:8px;height:8px;border-radius:50%;background:#1aa35a;box-shadow:0 0 0 4px #1aa35a22}
+
+.label{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:8px;color:var(--soft)}
+
+.project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding:44px 0;border-bottom:1px solid var(--line)}
+.project:last-of-type{border-bottom:0}
+.project h2{font-size:24px;font-weight:500;letter-spacing:-.015em;margin:0 0 10px;line-height:1.25}
+.project p{margin:0 0 18px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0}
+.facts dt{color:var(--soft)}
+.facts dd{margin:0}
+.shot{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;align-self:start}
+.shot img{display:block;width:100%;height:auto}
+.shot.square{max-width:300px}
+
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 40px;margin:8px 0 0;padding:0;list-style:none}
+.more li{padding:18px 0;border-bottom:1px solid var(--line)}
+.more b{display:block;font-weight:500;margin-bottom:2px}
+.more span{color:var(--soft);font-size:15px}
+
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding:36px 0 8px}
+.about p{margin:0 0 14px;color:var(--soft)}
+.about ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.about li{border:1px solid var(--line);border-radius:4px;padding:3px 9px;background:#fff}
+
+section{margin-top:72px}
+footer{margin-top:96px;padding:48px 0 64px;border-top:1px solid var(--ink)}
+footer h2{font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-.02em;margin:0 0 14px;line-height:1.15}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:6px;text-decoration:none;font-weight:500}
+.btn:hover{background:#000;color:#fff}
+.copy{border:0;background:none;font:inherit;color:var(--soft);cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.copy:hover{color:var(--ink)}
+
+@media (max-width:760px){
+  .intro{padding:56px 0 48px}
+  .project,.about{grid-template-columns:1fr;gap:20px}
+  .project .shot{order:-1}
+  nav .links{gap:14px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="tag">Available for freelance &amp; contract work · Remote, worldwide</div>
-  <h1>I build <span>products that ship</span>: SaaS, Web3 apps, games and bots.</h1>
-  <p class="lead">Full-stack developer with a 42 school background who takes ideas from zero to live: Next.js SaaS with auth and payments, Solana and Polygon apps, Roblox games, trading and automation bots. Fast delivery, clean code, clear communication in English and French.</p>
-  <div class="cta">
-    <a class="btn primary" href="mailto:boleaaxel@gmail.com?subject=Project%20inquiry">Email me</a>
-    <a class="btn ghost" href="https://github.com/axelairee">GitHub</a>
-  </div>
-  <div class="skills">
-    <span>TypeScript</span><span>Next.js / React</span><span>Node.js</span><span>Python</span><span>Supabase / Postgres</span><span>Prisma</span><span>Solana</span><span>Polygon / EVM</span><span>Roblox Luau</span><span>WebSockets</span><span>Telegram / WhatsApp bots</span><span>Scraping &amp; automation</span><span>Vercel / VPS</span><span>C / C++</span>
-  </div>
+<div class="page">
+
+<nav>
+  <b>Axel Bolea</b>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="intro">
+  <h1>I build web apps, games and bots, <span>from the first commit to the live product.</span></h1>
+  <p>French developer trained at 42, based in Bangkok, working remotely with clients anywhere. I handle the whole thing myself: backend, frontend, payments, deploy, and the boring parts after launch.</p>
+  <div class="status mono"><i></i>Taking new projects for December</div>
 </header>
 
-<h2>Selected work</h2>
-<div class="grid">
-  <div class="card"><img src="img/klaim.jpg" alt="KLAIM game">
-    <div class="body"><h3>KLAIM — real-money 1v1 web game on Solana</h3>
-    <p>Real-time paper.io-style multiplayer where players wager SOL. Matchmaking, server-authoritative game loop, wallet payments and payouts, profiles, daily missions, skins and seasons.</p>
-    <div class="stack">Node.js · WebSockets · Solana · Canvas</div>
-    <div class="links"><a href="https://playklaim.xyz">playklaim.xyz</a></div></div></div>
+<section id="work">
+  <div class="label mono"><span>Selected work</span><span>2025–2026</span></div>
 
-  <div class="card"><img src="img/unmedia.jpg" alt="UnMedia">
-    <div class="body"><h3>UnMedia — CRM SaaS for creator agencies</h3>
-    <p>Operations layer for creators, agencies and chat teams on a subscription platform: dashboards, fan CRM, automations, team roles, pricing and onboarding.</p>
-    <div class="stack">Next.js · TypeScript · Postgres · Neon · Vercel</div>
-    <div class="links"><a href="https://www.unmedia.fr">unmedia.fr</a></div></div></div>
+  <article class="project">
+    <div>
+      <h2>KLAIM</h2>
+      <p>A real-money 1v1 browser game on Solana. Two players fight for territory in real time and the winner takes the pot. I built the game server, matchmaking, wallet deposits and payouts, profiles, missions and the admin tools.</p>
+      <dl class="facts mono">
+        <dt>Stack</dt><dd>Node.js, WebSockets, Canvas, Solana</dd>
+        <dt>Status</dt><dd>Live, real matches settled on mainnet</dd>
+        <dt>Link</dt><dd><a href="https://playklaim.xyz">playklaim.xyz</a></dd>
+      </dl>
+    </div>
+    <a class="shot" href="https://playklaim.xyz"><img src="img/klaim.jpg" alt="KLAIM lobby with the PvP games and weekly prize pool" loading="lazy" width="1000" height="625"></a>
+  </article>
 
-  <div class="card"><img src="img/polywin.jpg" alt="PolyWin">
-    <div class="body"><h3>PolyWin — prediction market on Polygon</h3>
-    <p>French prediction-market platform: buy and sell YES/NO positions on real-world events, settled in USDC. Web app plus API, monorepo architecture.</p>
-    <div class="stack">Next.js · Node API · Polygon · USDC</div></div></div>
+  <article class="project">
+    <div>
+      <h2>UnMedia</h2>
+      <p>A CRM for creator agencies: revenue dashboards, a fan database, message automations, team roles and subscriptions. French market, SEO set up, indexed on Google and Bing.</p>
+      <dl class="facts mono">
+        <dt>Stack</dt><dd>Next.js, TypeScript, Postgres (Neon), Vercel</dd>
+        <dt>Status</dt><dd>Live</dd>
+        <dt>Link</dt><dd><a href="https://www.unmedia.fr">unmedia.fr</a></dd>
+      </dl>
+    </div>
+    <a class="shot" href="https://www.unmedia.fr"><img src="img/unmedia.jpg" alt="UnMedia landing page with its dashboard preview" loading="lazy" width="1000" height="625"></a>
+  </article>
 
-  <div class="card"><img src="img/captions.jpg" alt="Captions Factory">
-    <div class="body"><h3>Captions Factory — AI captions for short videos</h3>
-    <p>Drop a clip, get word-timed animated captions for TikTok, Reels and Shorts. Speech-to-text, styling engine and ffmpeg render pipeline running serverless.</p>
-    <div class="stack">Python · ffmpeg · Speech-to-text · Vercel Blob</div>
-    <div class="links"><a href="https://captions-factory.vercel.app">captions-factory.vercel.app</a></div></div></div>
+  <article class="project">
+    <div>
+      <h2>Medical practice website</h2>
+      <p>Client work for a gastroenterologist in France. Six sections, Doctolib booking, opening hours, directions and an FAQ. Fast, accessible and readable for older patients.</p>
+      <dl class="facts mono">
+        <dt>Stack</dt><dd>HTML, CSS, JavaScript, SEO</dd>
+        <dt>Client</dt><dd>Dr Marc-Antoine Lemaire</dd>
+      </dl>
+    </div>
+    <div class="shot"><img src="img/lemaire.jpg" alt="Homepage of the medical practice website" loading="lazy" width="1000" height="625"></div>
+  </article>
 
-  <div class="card"><img src="img/lemaire.jpg" alt="Medical practice website">
-    <div class="body"><h3>Client website — medical practice</h3>
-    <p>Fast, accessible static site for a gastroenterology practice in France: services, practical info, online booking link, SEO.</p>
-    <div class="stack">HTML · CSS · JS · SEO</div></div></div>
+  <article class="project">
+    <div>
+      <h2>Captions Factory</h2>
+      <p>Drop a short video and get word-timed animated captions back, ready for TikTok, Reels and Shorts. Speech-to-text, a styling engine and an ffmpeg render pipeline, all running serverless.</p>
+      <dl class="facts mono">
+        <dt>Stack</dt><dd>Python, Whisper, ffmpeg, Vercel</dd>
+        <dt>Status</dt><dd>Live</dd>
+        <dt>Link</dt><dd><a href="https://captions-factory.vercel.app">captions-factory.vercel.app</a></dd>
+      </dl>
+    </div>
+    <a class="shot" href="https://captions-factory.vercel.app"><img src="img/captions.jpg" alt="Captions Factory upload screen" loading="lazy" width="1000" height="625"></a>
+  </article>
 
-  <div class="card"><img src="img/slash.jpg" alt="Roblox games">
-    <div class="body"><h3>Roblox games — five titles in production</h3>
-    <p>Slash the Fruit, Claim or Die, Junkyard RNG, Jujutsu Unleashed, Blox Street Racers: game loops, DataStore saves, game passes and dev products, shops, quests, VFX and mobile UI.</p>
-    <div class="stack">Luau · Rojo · DataStores · Monetization</div></div></div>
+  <article class="project">
+    <div>
+      <h2>Roblox games</h2>
+      <p>Five games in Luau with Rojo: Slash the Fruit, Claim or Die, Junkyard RNG, Jujutsu Unleashed and Blox Street Racers. Game loops, DataStore saves, shops, game passes, quests, VFX and mobile controls.</p>
+      <dl class="facts mono">
+        <dt>Stack</dt><dd>Luau, Rojo, DataStores</dd>
+        <dt>Play</dt><dd><a href="https://www.roblox.com/games/109839891962519/SLASH-THE-FRUIT">Slash the Fruit</a></dd>
+      </dl>
+    </div>
+    <div class="shot square"><img src="img/slash.jpg" alt="Auto Slash game pass icon from Slash the Fruit" loading="lazy" width="1000" height="1000"></div>
+  </article>
 
-  <div class="card"><div class="ph">🎮</div>
-    <div class="body"><h3>TikTok LIVE interactive game</h3>
-    <p>Lane-battle game where live viewers spawn units by sending gifts, comments and likes. Real-time event feed to a browser game for streamers.</p>
-    <div class="stack">Node.js · TikTok LIVE events · WebSocket · Canvas</div></div></div>
+  <div class="label mono" style="margin-top:56px"><span>Also built</span><span></span></div>
+  <ul class="more">
+    <li><b>PolyWin</b><span>Prediction market on Polygon. Buy YES or NO on real events, settled in USDC.</span></li>
+    <li><b>TikTok LIVE game</b><span>Viewers spawn units in a lane battle by sending gifts, likes and comments.</span></li>
+    <li><b>PhoneDeck</b><span>Control a wall of iPhones from one Mac: live screens, taps and swipes, broadcast to a group.</span></li>
+    <li><b>Trading bots</b><span>Polymarket bots with a research lab, a paper-trading dashboard on a VPS, wallet scanners.</span></li>
+    <li><b>Messaging automation</b><span>LLM-driven Telegram bots, scheduled WhatsApp flows, Instagram scrapers.</span></li>
+    <li><b>Roblox game marketplace</b><span>Buy and sell games with verified stats. Next.js and Supabase realtime.</span></li>
+  </ul>
+</section>
 
-  <div class="card"><div class="ph">📱</div>
-    <div class="body"><h3>PhoneDeck — control many iPhones from one Mac</h3>
-    <p>Every iPhone screen live in a grid; tap, swipe and type on each, or broadcast one gesture to a whole group. Secure remote link.</p>
-    <div class="stack">Node.js · WebDriverAgent · WebSockets</div></div></div>
+<section id="about">
+  <div class="label mono"><span>About</span><span></span></div>
+  <div class="about">
+    <div>
+      <p>I learned to code at 42, the peer-to-peer school with no teachers, in C and C++. Since then I've mostly shipped my own products, which means I care about the parts clients care about: it works, it's fast, and it's still running a month later.</p>
+      <p>I write in English and French and reply the same day.</p>
+    </div>
+    <div>
+      <ul class="mono">
+        <li>TypeScript</li><li>Next.js</li><li>React</li><li>Node.js</li><li>Python</li><li>Postgres</li><li>Supabase</li><li>Prisma</li><li>Solana</li><li>EVM</li><li>Luau</li><li>WebSockets</li><li>Telegram bots</li><li>Scraping</li><li>Vercel</li><li>Linux VPS</li><li>C / C++</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-  <div class="card"><div class="ph">📈</div>
-    <div class="body"><h3>Trading &amp; data bots</h3>
-    <p>Polymarket BTC 5-minute trading bot and research lab, arbitrage paper-trader on a VPS dashboard, pump.fun launch simulator, wallet scanner.</p>
-    <div class="stack">Python · Node.js · REST/WebSocket APIs · SQLite</div></div></div>
-
-  <div class="card"><div class="ph">🤖</div>
-    <div class="body"><h3>Automation: Telegram, WhatsApp, Instagram</h3>
-    <p>Multi-bot Telegram rooms driven by LLMs, scheduled WhatsApp automations, Instagram profile scrapers and handle checkers, carousel generators.</p>
-    <div class="stack">Claude/OpenAI APIs · Baileys · Puppeteer</div></div></div>
-
-  <div class="card"><div class="ph">🏪</div>
-    <div class="body"><h3>Marketplaces &amp; dashboards</h3>
-    <p>Roblox game marketplace with verified stats (Next.js 16 + Supabase realtime), escrow marketplace and a Facebook Ads dashboard.</p>
-    <div class="stack">Next.js · Supabase · Tailwind · Charts</div></div></div>
-</div>
-
-<h2>What I can build for you</h2>
-<div class="services">
-  <div class="svc"><b>SaaS &amp; web apps</b><span>MVP to production: auth, payments, dashboards, admin.</span></div>
-  <div class="svc"><b>Web3 / crypto</b><span>Solana &amp; EVM apps, wallets, bots, token tools.</span></div>
-  <div class="svc"><b>Roblox development</b><span>Systems, full games, monetization, UI.</span></div>
-  <div class="svc"><b>Bots &amp; automation</b><span>Telegram, Discord, WhatsApp, scrapers, trading.</span></div>
-  <div class="svc"><b>Landing pages &amp; sites</b><span>Fast, SEO-ready sites delivered in days.</span></div>
-  <div class="svc"><b>Streamer tools</b><span>TikTok LIVE / Twitch interactive games &amp; overlays.</span></div>
-</div>
-
-<footer>
-  <b>Let's talk:</b> <a href="mailto:boleaaxel@gmail.com">boleaaxel@gmail.com</a> · <a href="https://github.com/axelairee">github.com/axelairee</a><br>
-  Remote · English &amp; French · Replies within a few hours
+<footer id="contact">
+  <h2>Have something to build?</h2>
+  <p style="color:var(--soft);margin:0 0 22px;max-width:560px">Send me what you need and your deadline. I'll answer with a price, a plan and a first milestone you can check.</p>
+  <div class="row">
+    <a class="btn" href="mailto:boleaaxel@gmail.com?subject=Project">boleaaxel@gmail.com</a>
+    <button class="copy mono" id="copy" type="button">Copy email</button>
+    <a class="mono" href="https://github.com/axelairee">GitHub</a>
+  </div>
 </footer>
+
 </div>
+<script>
+document.getElementById('copy').addEventListener('click', async e => {
+  try { await navigator.clipboard.writeText('boleaaxel@gmail.com'); e.target.textContent = 'Copied'; }
+  catch { e.target.textContent = 'boleaaxel@gmail.com'; }
+});
+</script>
 </body>
 </html>
